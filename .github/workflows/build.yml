@@ -1,46 +1,22 @@
-name: Build Geode Mod
-
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - "**"
-
-jobs:
-  build:
-    strategy:
-      fail-fast: false
-      matrix:
-        config:
-          - name: Windows
-            os: windows-latest
-          - name: macOS
-            os: macos-latest
-          - name: Android32
-            os: ubuntu-latest
-            target: Android32
-          - name: Android64
-            os: ubuntu-latest
-            target: Android64
-    name: ${{ matrix.config.name }}
-    runs-on: ${{ matrix.config.os }}
-    steps:
-      - uses: actions/checkout@v4
-      - name: Build the mod
-        uses: geode-sdk/build-geode-mod@main
-        with:
-          sdk: stable
-          combine: true
-          target: ${{ matrix.config.target }}
-
-  package:
-    name: Package builds
-    runs-on: ubuntu-latest
-    needs: ["build"]
-    steps:
-      - uses: geode-sdk/build-geode-mod/combine@main
-        id: build
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Build Output
-          path: ${{ steps.build.outputs.build-output }}
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "version": "v1.0.0",
+  "id": "william.stat-editor",
+  "name": "Stat Editor",
+  "developer": "OrfumGD",
+  "description": "Edit your Geometry Dash stats from the mod settings.",
+  "settings": {
+    "stars":        { "type": "int", "name": "Stars",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "moons":        { "type": "int", "name": "Moons",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "mana-orbs":    { "type": "int", "name": "Mana Orbs",    "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "orbs":         { "type": "int", "name": "Orbs",         "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "diamonds":     { "type": "int", "name": "Diamonds",     "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "user-coins":   { "type": "int", "name": "User Coins",   "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "secret-coins": { "type": "int", "name": "Secret Coins", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "demon-keys":   { "type": "int", "name": "Demon Keys",   "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "demons":       { "type": "int", "name": "Demons",       "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "custom-id":    { "type": "string", "name": "Custom Stat ID", "default": "16" },
+    "custom-value": { "type": "int", "name": "Custom Stat Value", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } }
+  }
+}
