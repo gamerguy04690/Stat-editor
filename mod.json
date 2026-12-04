@@ -1,10 +1,10 @@
 {
-  "geode": "4.6.0",
-  "gd": { "win": "2.2074", "android": "2.2074", "mac": "2.2074", "ios": "2.2074" },
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
   "version": "v1.0.0",
   "id": "william.stat-editor",
   "name": "Stat Editor",
-  "developer": "OrfumGDYT",
+  "developer": "OrfumGD",
   "description": "Edit your Geometry Dash stats from the mod settings.",
   "settings": {
     "stars":        { "type": "int", "name": "Stars",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
