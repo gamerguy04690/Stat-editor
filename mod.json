@@ -2,10 +2,11 @@
   "geode": "6.1.0",
   "gd": { "android": "2.2091" },
   "version": "v1.0.0",
-  "id": "william.stat-editor",
+  "id": "orfumgd.stat-editor",
   "name": "Stat Editor",
   "developer": "OrfumGD",
-  "description": "Edit your Geometry Dash stats from the mod settings.",
+  "description": "Edit your Geometry Dash stats (stars, moons, mana orbs, diamonds, coins, keys and more) from the mod settings. Edits your local save; stats may sync to the servers.",
+  "tags": ["cheat"],
   "settings": {
     "stars":        { "type": "int", "name": "Stars",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
     "moons":        { "type": "int", "name": "Moons",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
@@ -16,7 +17,7 @@
     "secret-coins": { "type": "int", "name": "Secret Coins", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
     "demon-keys":   { "type": "int", "name": "Demon Keys",   "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
     "demons":       { "type": "int", "name": "Demons",       "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
-    "custom-id":    { "type": "string", "name": "Custom Stat ID", "default": "16" },
-    "custom-value": { "type": "int", "name": "Custom Stat Value", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } }
+    "custom-id":    { "type": "string", "name": "Custom Stat ID", "description": "Any raw stat ID, e.g. 16 (fire shards).", "default": "16" },
+    "custom-value": { "type": "int", "name": "Custom Stat Value", "description": "Value written to the Custom Stat ID above when you change it.", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } }
   }
 }
