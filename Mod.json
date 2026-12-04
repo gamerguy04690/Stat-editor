@@ -1,0 +1,22 @@
+{
+  "geode": "4.6.0",
+  "gd": { "win": "2.2074", "android": "2.2074", "mac": "2.2074", "ios": "2.2074" },
+  "version": "v1.0.0",
+  "id": "william.stat-editor",
+  "name": "Stat Editor",
+  "developer": "OrfumGDYT",
+  "description": "Edit your Geometry Dash stats from the mod settings.",
+  "settings": {
+    "stars":        { "type": "int", "name": "Stars",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "moons":        { "type": "int", "name": "Moons",        "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "mana-orbs":    { "type": "int", "name": "Mana Orbs",    "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "orbs":         { "type": "int", "name": "Orbs",         "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "diamonds":     { "type": "int", "name": "Diamonds",     "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "user-coins":   { "type": "int", "name": "User Coins",   "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "secret-coins": { "type": "int", "name": "Secret Coins", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "demon-keys":   { "type": "int", "name": "Demon Keys",   "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "demons":       { "type": "int", "name": "Demons",       "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } },
+    "custom-id":    { "type": "string", "name": "Custom Stat ID", "default": "16" },
+    "custom-value": { "type": "int", "name": "Custom Stat Value", "default": 0, "min": 0, "max": 2147483647, "control": { "input": true, "arrows": false, "slider": false } }
+  }
+}
